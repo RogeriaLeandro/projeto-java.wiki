@@ -19,19 +19,14 @@ todos os brasileiros.</p>
 
 <table>
   <tr>
-    <th>Firstname</th>
-    <th>Lastname</th>
-    <th>Age</th>
+    <th>![](https://static.wixstatic.com/media/8cada0_ae1e491fa4674e0eac1e616f501059bf~mv2.jpg/v1/fill/w_42,h_40,al_c,q_80/petroleo.webp)</th>
+    <th>![](https://static.wixstatic.com/media/8cada0_2e3c6519f46948358d7d36e37c17a35f~mv2.jpg/v1/fill/w_38,h_47,al_c,q_80/gas.webp)</th>
+    <th>![](https://static.wixstatic.com/media/8cada0_5864693b1b924d9b98b9c78cee28ec8b~mv2.jpg/v1/fill/w_59,h_40,al_c,lg_1,q_80/pescado.webp)</th>
   </tr>
   <tr>
-    <td>Jill</td>
-    <td>Smith</td>
-    <td>50</td>
-  </tr>
-  <tr>
-    <td>Eve</td>
-    <td>Jackson</td>
-    <td>94</td>
+    <td>95%</td>
+    <td>80%</td>
+    <td>45%</td>
   </tr>
 </table>
 
