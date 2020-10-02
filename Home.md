@@ -30,11 +30,9 @@ todos os brasileiros.</p>
   </tr>
 </table>
 
-![](https://static.wixstatic.com/media/8cada0_5864693b1b924d9b98b9c78cee28ec8b~mv2.jpg/v1/fill/w_59,h_40,al_c,lg_1,q_80/pescado.webp)
-
 <ul>
-    			<li>Home</li>
-    			<li><a href="sobre.html">Sobre</a></li>
-    			<li><a href="http://www.devmedia.com.br" target="blank">Sobre2</a></li>
-    			<li>Contato</li>
-    			<br>
+    <li><a id="MAR TERRITORIAL">MAR TERRITORIAL</a></li>
+    <li><a id="MAR TERRITORIAL">ZONA CONTÍGUA</a></li>
+    <li><a id="MAR TERRITORIAL">ZONA ECONÔMICA EXCLUSIVA</a></li>
+    <li><a id="MAR TERRITORIAL">PLATAFORMA CONTINENTAL</a></li>
+</ul>
